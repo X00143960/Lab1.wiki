@@ -34,5 +34,12 @@ Multiple lines of code can go here
 |Peter|23|
 |Sean|27|
 
-[Youtube](www.youtube.com)
+[Youtube](www.youtube.com/ "Visit Youtube")
 
+[Large Heading](#Large-Heading)
+
+- [x] Yes
+- [ ] No
+- [ ] No
+
+👍 
